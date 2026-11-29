@@ -1,0 +1,8 @@
+{
+  "name": "YoggySothhers — Illustration & Roblox Systems",
+  "description": "website portfolio for YogghySothhers",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
